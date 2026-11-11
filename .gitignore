@@ -11,3 +11,5 @@ media
 *.png
 *.jpg
 /inputs/
+config.bat
+node_modules

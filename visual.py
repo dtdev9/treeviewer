@@ -1,5 +1,6 @@
 from __future__ import unicode_literals
 
+import utils.session
 import numpy as np
 import pandas as pd
 import json
